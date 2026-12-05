@@ -30,7 +30,8 @@ CEOCommunication/
 │   ├── 02_sentiment.ipynb 
 │   ├── 03_regression.ipynb  
 │   ├── 04_extension_intercoder_reliability.ipynb          
-│   ├── 05_extension_sentiment_analysis.ipynb       
+│   ├── 05_extension_sentiment_analysis.ipynb
+│   ├── 06_extension_improvements.ipynb      
 ├── results/                                       
 │   ├── figures/
 │   ├── tables/
